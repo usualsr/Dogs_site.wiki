@@ -1,0 +1,1 @@
+html home --color variation --simply red at top and green at bottom and yellow at middle
